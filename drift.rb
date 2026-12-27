@@ -5,15 +5,15 @@
 class Drift < Formula
   desc "A standalone git diff pager for the terminal."
   homepage "https://github.com/aymanbagabas/drift"
-  version "0.0.16"
+  version "0.0.17"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.16/drift_0.0.16_darwin_amd64.tar.gz"
-      sha256 "a2e8f364d078a65faafe4bbb60d7adfe82fe60d0771b98e8a2cb9f19e59d8d0f"
+      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.17/drift_0.0.17_darwin_amd64.tar.gz"
+      sha256 "4d675118d91a5997c1180ce162cdc30aaa0649291ed6cc87b08485464f64aec9"
 
       define_method(:install) do
         bin.install "drift"
@@ -23,8 +23,8 @@ class Drift < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.16/drift_0.0.16_darwin_arm64.tar.gz"
-      sha256 "17cb10f102f656784d917dc204ce90666d7f5723e2576b3e79d1160181a44598"
+      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.17/drift_0.0.17_darwin_arm64.tar.gz"
+      sha256 "48919442057c5743bd3e3c0cf3700a6f5ea8781f25a971ead50899634083d058"
 
       define_method(:install) do
         bin.install "drift"
@@ -37,8 +37,8 @@ class Drift < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.16/drift_0.0.16_linux_amd64.tar.gz"
-      sha256 "4c4f359054cecd3db7ce80b21b2defaebba30a7e3de4d19aef581b4a1312174c"
+      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.17/drift_0.0.17_linux_amd64.tar.gz"
+      sha256 "474ded8f1a301308477c8077fa2eb9ae804f474bab796d7c38ee62f88cbf760e"
       define_method(:install) do
         bin.install "drift"
         bash_completion.install "completions/drift.bash" => "drift"
@@ -47,8 +47,8 @@ class Drift < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.16/drift_0.0.16_linux_arm64.tar.gz"
-      sha256 "f67dcf7599d00f63b6432f4a876c5be160c1423fc26b56eaba4b9b5e99a878c0"
+      url "https://github.com/aymanbagabas/drift/releases/download/v0.0.17/drift_0.0.17_linux_arm64.tar.gz"
+      sha256 "8d2cd4b81cfd5f51adad4a3459bc73af9b74a0e549cb6c3348d6184017358bfd"
       define_method(:install) do
         bin.install "drift"
         bash_completion.install "completions/drift.bash" => "drift"
