@@ -5,21 +5,21 @@
 class Nowplaying < Formula
   desc "Read and control the media player that is playing now"
   homepage "https://github.com/aymanbagabas/nowplaying"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.0/nowplaying_0.1.0_darwin_amd64.tar.gz"
-      sha256 "ebe8ff19b41ecd289dc0a9e408bab1ee8b8aa8bf01a6a1a37668baa6fccf72d5"
+      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_darwin_amd64.tar.gz"
+      sha256 "ae35c0658eae7ba76c8d6c629822817c8ed1e6602f92e2026aefa25bda21042a"
 
       define_method(:install) do
         bin.install "now"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.0/nowplaying_0.1.0_darwin_arm64.tar.gz"
-      sha256 "e35bb6140955c3f0ce6f0472cfeb80e144746ffc84ece2ee4dd19fef12c8d406"
+      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_darwin_arm64.tar.gz"
+      sha256 "7469bc681695153223b6ee8c0dd59a8613a6b4cc467d09aca0b66b84dc1f364c"
 
       define_method(:install) do
         bin.install "now"
@@ -29,15 +29,15 @@ class Nowplaying < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.0/nowplaying_0.1.0_linux_amd64.tar.gz"
-      sha256 "22ffc3cd8f442627c5bbedc8e05f4ee6b5ce2bd66963a54da95a1d353f13031d"
+      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_linux_amd64.tar.gz"
+      sha256 "c60418a3c71d24e7b5d6e7b37789b6f91e16855813431b0a37cfa9656a40d1a7"
       define_method(:install) do
         bin.install "now"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.0/nowplaying_0.1.0_linux_arm64.tar.gz"
-      sha256 "a60fff868165c6b21b8d995773f6de8aea4abaa56ca8bd09920029277af2568a"
+      url "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_linux_arm64.tar.gz"
+      sha256 "2e2194df773a4c27acf5bfbab20372ec3ea4a15ab29de4e72e65e0e1846d5d56"
       define_method(:install) do
         bin.install "now"
       end
